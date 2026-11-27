@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="CSS/styles.css">
+</head>
+<body>
+  <div class="contenedor">
+    <h1>Bienvenido</h1>
+    <h2 id="bienvenido"></h2>
+    <p>Has iniciado sesion correctamente.</p>
+    <button id="cerrarSesion">Cerrar sesion</button>
+
+  </div>
+  <div>
+    <h2>Registro de materias a estudiar</h2>
+    <form class="formulario" novalidate>
+      <label>Nombre de la materia:
+        <input type="text" name="nombreMateria" required>
+        <small id="error-nombreMateria"></small>
+      </label>
+      <label>Codigo de la materia:
+        <input type="text" name="codigoMateria" required>
+        <small id="error-codigoMateria"></small>
+      </label>
+      <label>Area:
+        <input type="text" name="area" required>
+        <small id="error-area"></small>
+      </label>
+      <label>Nivel:
+        <input type="text" name="nivel" required>
+        <small id="error-nivel"></small>
+      </label>
+      <label>Semestre:
+        <input type="number" name="semestre" required>
+        <small id="error-semestre"></small>
+      </label>
+      <label>Creditos:
+        <input type="number" name="creditos" required>
+        <small id="error-creditos"></small>
+      </label>
+      <label>Intensidad horaria semanal:
+        <input type="number" name="intensidadHoraria" required>
+        <small id="error-intensidadHoraria"></small>
+      </label>
+      <label>Modalidad:
+        <input type="text" name="modalidad" required>
+        <small id="error-modalidad"></small>
+      </label>
+      <label>Jornada:
+        <input type="text" name="jornada" required>
+        <small id="error-jornada"></small>
+      </label>
+      <label>Nombre del docente:
+        <input type="text" name="docente" required>
+        <small id="error-docente"></small>
+      </label>
+      <label>Correo del docente:
+        <input type="email" name="correoDocente" required>
+        <small id="error-correoDocente"></small>
+      </label>
+      <label>Programa:
+        <input type="text" name="programa" required>
+        <small id="error-programa"></small>
+      </label>
+      <label>Aula:
+        <input type="text" name="aula" required>
+        <small id="error-aula"></small>
+      </label>
+      <label>Horario:
+        <input type="text" name="horario" required>
+        <small id="error-horario"></small>
+      </label>
+      <label>Fecha de inicio:
+        <input type="date" name="fechaInicio" required>
+        <small id="error-fechaInicio"></small>
+      </label>
+      <label>Fecha de finalizacion:
+        <input type="date" name="fechaFinalizacion" required>
+        <small id="error-fechaFinalizacion"></small>
+      </label>
+
+      <button type="submit">Registrar</button>
+    </form>
+
+    <p class="mensaje"></p>
+
+    <h2>Datos registrados</h2>
+    <div style="overflow-x: auto;">
+      <table border="1">
+        <thead>
+          <tr>
+            <th>Materia</th>
+            <th>Codigo</th>
+            <th>Area</th>
+            <th>Nivel</th>
+            <th>Semestre</th>
+            <th>Creditos</th>
+            <th>Horas semanales</th>
+            <th>Modalidad</th>
+            <th>Jornada</th>
+            <th>Docente</th>
+            <th>Correo docente</th>
+            <th>Programa</th>
+            <th>Aula</th>
+            <th>Horario</th>
+            <th>Fecha inicio</th>
+            <th>Fecha finalizacion</th>
+            <th>Fecha de registro</th>
+          </tr>
+        </thead>
+        <tbody class="cuerpoTabla"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="JS/inicio.js"></script>
+</body>
+</html>
